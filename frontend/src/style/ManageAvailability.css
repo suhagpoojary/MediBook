@@ -1,0 +1,97 @@
+.manage-availability {
+  padding: 30px;
+  min-height: 100vh;
+  background: #f5f8f7;
+}
+
+.availability-header {
+  margin-bottom: 25px;
+}
+
+.availability-header h1 {
+  color: #16735c;
+  font-size: 28px;
+}
+
+.availability-header p {
+  color: #666;
+  margin-top: 8px;
+}
+
+.availability-form {
+  max-width: 550px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.availability-form label {
+  display: block;
+  margin-bottom: 8px;
+  color: #444;
+  font-weight: 600;
+}
+
+.availability-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.availability-form input:focus {
+  outline: none;
+  border-color: #16735c;
+}
+
+.availability-form button {
+  width: 100%;
+  padding: 13px;
+  background: #16735c;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.availability-form button:hover {
+  background: #105b48;
+}
+
+.availability-message {
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.time-selection {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.time-selection select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+.back-dashboard-btn {
+  background: #16735c;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-size: 14px;
+  width: auto;
+}
+
+.back-dashboard-btn:hover {
+  background: #105642;
+}

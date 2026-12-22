@@ -1,0 +1,232 @@
+.doctor-management {
+  padding: 30px;
+}
+
+.doctor-management h1 {
+  color: #16735c;
+  margin-bottom: 8px;
+}
+
+.doctor-management p {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.doctor-table-container {
+  width: 100%;
+  overflow-x: auto;
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.doctor-table-container table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 750px;
+}
+
+.doctor-table-container th,
+.doctor-table-container td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.doctor-table-container th {
+  background: #f0f7f4;
+  color: #16735c;
+  font-weight: 600;
+}
+
+.doctor-table-container td {
+  color: #444;
+}
+
+.doctor-table-container tr:hover {
+  background: #f9fcfa;
+}
+
+.back-dashboard-btn {
+  background: #16735c;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.back-dashboard-btn:hover {
+  background: #105642;
+}
+
+.edit-doctor-btn {
+  background: #16735c;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-doctor-btn:hover {
+  background: #105642;
+}
+
+.update-message {
+  padding: 12px;
+  margin: 15px 0;
+  background: #e8f5e9;
+  color: #16735c;
+  border-radius: 6px;
+}
+
+/* Edit Doctor Form */
+
+.edit-doctor-form {
+  background: #ffffff;
+  padding: 30px;
+  margin: 25px 0;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+  max-width: 750px;
+}
+
+.edit-doctor-form h2 {
+  color: #16735c;
+  font-size: 23px;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #e8f2ee;
+  padding-bottom: 15px;
+}
+
+.edit-doctor-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.edit-doctor-form label {
+  color: #333;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.edit-doctor-form input,
+.edit-doctor-form textarea,
+.edit-doctor-form select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d5e2dc;
+  border-radius: 7px;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+  font-family: inherit;
+  background: #ffffff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.edit-doctor-form input:focus,
+.edit-doctor-form textarea:focus,
+.edit-doctor-form select:focus {
+  border-color: #16735c;
+  box-shadow: 0 0 0 3px rgba(22, 115, 92, 0.12);
+}
+
+.edit-doctor-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.edit-doctor-form button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  margin-top: 12px;
+}
+
+.edit-doctor-form button[type="submit"] {
+  background: #16735c;
+  color: white;
+}
+
+.edit-doctor-form button[type="submit"]:hover {
+  background: #105642;
+}
+
+.edit-doctor-form button[type="submit"]:disabled {
+  background: #8ab5a7;
+  cursor: not-allowed;
+}
+
+.edit-doctor-form button[type="button"] {
+  background: #eeeeee;
+  color: #444;
+}
+
+.edit-doctor-form button[type="button"]:hover {
+  background: #dddddd;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .edit-doctor-form {
+    padding: 22px;
+    max-width: 100%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .edit-doctor-form {
+    padding: 18px;
+    margin: 18px 0;
+  }
+
+  .edit-doctor-form h2 {
+    font-size: 20px;
+  }
+
+  .edit-doctor-form input,
+  .edit-doctor-form textarea,
+  .edit-doctor-form select {
+    font-size: 13px;
+    padding: 11px;
+  }
+
+  .edit-doctor-form button {
+    width: 100%;
+  }
+}
+
+.add-doctor-btn {
+  background: #16735c;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 20px;
+  margin-left: 10px;
+}
+
+.add-doctor-btn:hover {
+  background: #105642;
+}
+
+@media (max-width: 480px) {
+  .add-doctor-btn {
+    margin-left: 0;
+    width: 100%;
+  }
+}

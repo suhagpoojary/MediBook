@@ -1,0 +1,67 @@
+.admin-dashboard {
+  padding: 30px;
+}
+
+.admin-dashboard h1 {
+  color: #16735c;
+  margin-bottom: 8px;
+}
+
+.admin-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.admin-stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  border-left: 5px solid #16735c;
+}
+
+.admin-stat-card h3 {
+  color: #555;
+  font-size: 16px;
+}
+
+.admin-stat-card h2 {
+  color: #16735c;
+  font-size: 30px;
+  margin-top: 15px;
+}
+
+.admin-navigation {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+
+.admin-navigation button {
+  background: #16735c;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.admin-navigation button:hover {
+  background: #105642;
+}
+
+@media (max-width: 768px) {
+  .admin-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}

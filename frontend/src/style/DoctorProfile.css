@@ -1,0 +1,97 @@
+/* Main Container */
+.doctor-profile-container {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+.doctor-profile-container h1 {
+  color: #16735c;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.doctor-profile-container p {
+  color: #666;
+  margin-bottom: 25px;
+  font-size: 15px;
+}
+
+/* Form */
+.doctor-profile-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Labels */
+.doctor-profile-container label {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+/* Inputs */
+.doctor-profile-container input,
+.doctor-profile-container textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d5dedb;
+  border-radius: 7px;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+  box-sizing: border-box;
+}
+
+.doctor-profile-container input:focus,
+.doctor-profile-container textarea:focus {
+  border-color: #16735c;
+  box-shadow: 0 0 0 3px rgba(22, 115, 92, 0.12);
+}
+
+/* Textarea */
+.doctor-profile-container textarea {
+  min-height: 110px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+/* Submit Button */
+.doctor-profile-container button {
+  margin-top: 12px;
+  padding: 13px;
+  background: #16735c;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.doctor-profile-container button:hover {
+  background: #105c49;
+}
+
+.doctor-profile-container button:disabled {
+  background: #91b5a9;
+  cursor: not-allowed;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .doctor-profile-container {
+    margin: 20px 15px;
+    padding: 22px;
+  }
+
+  .doctor-profile-container h1 {
+    font-size: 23px;
+  }
+}

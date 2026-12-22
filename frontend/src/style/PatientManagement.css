@@ -1,0 +1,60 @@
+.patient-management {
+  padding: 30px;
+  background: #f5f8f7;
+  min-height: 100vh;
+}
+
+.patient-management h2 {
+  color: #16735c;
+  margin-bottom: 25px;
+}
+
+.patient-management button {
+  background: #16735c;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 25px;
+}
+
+.patient-management button:hover {
+  background: #105642;
+}
+
+.patient-management table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.patient-management th,
+.patient-management td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.patient-management th {
+  background: #16735c;
+  color: white;
+}
+
+.patient-management tr:hover {
+  background: #f1f8f5;
+}
+
+@media (max-width: 600px) {
+  .patient-management {
+    padding: 15px;
+  }
+
+  .patient-management table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}

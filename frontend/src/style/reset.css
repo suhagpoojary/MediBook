@@ -1,0 +1,31 @@
+/* Remove default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Remove default button and input font differences */
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+/* Remove default link styling */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Responsive images */
+img {
+    max-width: 100%;
+    display: block;
+}

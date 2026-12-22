@@ -1,0 +1,105 @@
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #E8F7EF, #F7FAF8);
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    padding: 40px 35px;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(22, 115, 92, 0.12);
+}
+
+.login-card h1 {
+    text-align: center;
+    color: #16735c;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.login-subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.login-form label {
+    display: block;
+    margin-bottom: 7px;
+    color: #26352E;
+    font-weight: 600;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #DCE8E0;
+    border-radius: 7px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-form input:focus {
+    border-color: #16A36A;
+    box-shadow: 0 0 0 3px rgba(22, 163, 106, 0.12);
+}
+
+.login-btn {
+    width: 100%;
+    padding: 13px;
+    background: #16A36A;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 7px;
+    margin-top: 8px;
+    transition: all 0.2s ease;
+}
+
+.login-btn:hover {
+    background: #117A50;
+}
+
+.login-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.login-footer {
+    text-align: center;
+    margin-top: 22px;
+    color: #64748b;
+}
+
+.login-footer a {
+    color: #16A36A;
+    font-weight: 600;
+}
+
+.login-footer a:hover {
+    text-decoration: underline;
+}
+
+.show-password-btn {
+    background: transparent;
+    color: #16A36A;
+    padding: 5px 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.show-password-btn:hover {
+    color: #117A50;
+}

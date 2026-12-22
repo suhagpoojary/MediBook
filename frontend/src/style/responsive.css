@@ -1,0 +1,37 @@
+/* Tablet devices */
+@media (max-width: 992px) {
+    .container {
+        max-width: 90%;
+    }
+}
+
+/* Mobile devices */
+@media (max-width: 768px) {
+    .container {
+        width: 100%;
+        padding: 0 12px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    button {
+        padding: 10px 14px;
+    }
+}
+
+/* Small mobile devices */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 22px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+}

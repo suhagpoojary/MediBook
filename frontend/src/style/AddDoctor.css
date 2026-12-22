@@ -1,0 +1,130 @@
+.add-doctor-page {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.add-doctor-page h1 {
+  color: #16735c;
+  margin-bottom: 8px;
+}
+
+.add-doctor-page > p {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.add-doctor-page form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.add-doctor-page label {
+  color: #333;
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.add-doctor-page input,
+.add-doctor-page textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d5e2dc;
+  border-radius: 7px;
+  font-size: 14px;
+  box-sizing: border-box;
+  outline: none;
+  font-family: inherit;
+}
+
+.add-doctor-page input:focus,
+.add-doctor-page textarea:focus {
+  border-color: #16735c;
+  box-shadow: 0 0 0 3px rgba(22, 115, 92, 0.12);
+}
+
+.add-doctor-page textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.add-doctor-page button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.add-doctor-page button[type="submit"] {
+  background: #16735c;
+  color: white;
+}
+
+.add-doctor-page button[type="submit"]:hover {
+  background: #105642;
+}
+
+.add-doctor-page button[type="submit"]:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.add-doctor-page button[type="button"] {
+  background: #eeeeee;
+  color: #444;
+}
+
+.add-doctor-page button[type="button"]:hover {
+  background: #dddddd;
+}
+
+.add-doctor-page .error-message {
+  background: #fdeaea;
+  color: #c62828;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.add-doctor-page .success-message {
+  background: #e8f5e9;
+  color: #16735c;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .add-doctor-page {
+    margin: 20px;
+    padding: 22px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .add-doctor-page {
+    margin: 12px;
+    padding: 18px;
+  }
+
+  .add-doctor-page h1 {
+    font-size: 23px;
+  }
+
+  .add-doctor-page input,
+  .add-doctor-page textarea {
+    font-size: 13px;
+  }
+
+  .add-doctor-page button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,52 @@
+.doctor-dashboard {
+  padding: 30px;
+  min-height: 100vh;
+  background: #f5f8f7;
+}
+
+.dashboard-header {
+  margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+  color: #16735c;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.dashboard-header p {
+  color: #666;
+  font-size: 15px;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.dashboard-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+  border-left: 4px solid #16735c;
+}
+
+.dashboard-card h3 {
+  color: #555;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.dashboard-card h2 {
+  color: #16735c;
+  font-size: 32px;
+  margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,71 @@
+.doctor-appointments {
+  padding: 30px;
+  min-height: 100vh;
+  background: #f5f8f7;
+}
+
+.doctor-appointments h2 {
+  color: #16735c;
+  margin-bottom: 25px;
+}
+
+.doctor-appointments button {
+  border: none;
+  padding: 9px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.doctor-appointments > button {
+  background: #16735c;
+  color: white;
+  margin-bottom: 25px;
+}
+
+.doctor-appointments table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.doctor-appointments th,
+.doctor-appointments td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.doctor-appointments th {
+  background: #16735c;
+  color: white;
+}
+
+.doctor-appointments tr:hover {
+  background: #f1f8f5;
+}
+
+.doctor-appointments td button {
+  margin: 3px;
+  color: white;
+}
+
+.doctor-appointments td button:first-child {
+  background: #198754;
+}
+
+.doctor-appointments td button:last-child {
+  background: #dc3545;
+}
+
+@media (max-width: 600px) {
+  .doctor-appointments {
+    padding: 15px;
+  }
+
+  .doctor-appointments table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}

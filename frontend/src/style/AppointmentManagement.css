@@ -1,0 +1,60 @@
+.appointment-management {
+  padding: 30px;
+  background: #f5f8f7;
+  min-height: 100vh;
+}
+
+.appointment-management h2 {
+  color: #16735c;
+  margin-bottom: 25px;
+}
+
+.appointment-management button {
+  background: #16735c;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 25px;
+}
+
+.appointment-management button:hover {
+  background: #105642;
+}
+
+.appointment-management table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.appointment-management th,
+.appointment-management td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.appointment-management th {
+  background: #16735c;
+  color: white;
+}
+
+.appointment-management tr:hover {
+  background: #f1f8f5;
+}
+
+@media (max-width: 600px) {
+  .appointment-management {
+    padding: 15px;
+  }
+
+  .appointment-management table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
