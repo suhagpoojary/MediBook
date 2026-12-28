@@ -50,6 +50,7 @@ function AdminDashboard() {
         <button onClick={() => navigate("/admin/appointments")}>
           Manage Appointments
         </button>
+        <button onClick={() => navigate("/admin/profile")}>My Profile</button>
       </div>
 
       <div className="admin-stats-grid">

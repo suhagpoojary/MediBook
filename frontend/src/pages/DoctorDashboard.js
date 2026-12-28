@@ -53,7 +53,13 @@ function DoctorDashboard() {
         <button onClick={() => navigate("/doctor/availability")}>
           Manage Availability
         </button>
-        <button onClick={() => navigate("/doctor/profile")}>profile</button>
+        <button onClick={() => navigate("/doctor/profile")}>
+          Manage Doctor Profile
+        </button>
+
+        <button onClick={() => navigate("/doctor/my-profile")}>
+          My Profile
+        </button>
         <button onClick={() => navigate("/doctor/appointments")}>
           My Appointments
         </button>

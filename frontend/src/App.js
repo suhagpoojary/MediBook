@@ -16,7 +16,7 @@ import AddDoctor from "./pages/AddDoctor";
 import PatientManagement from "./pages/PatientManagement";
 import AppointmentManagement from "./pages/AppointmentManagement";
 import DoctorAppointments from "./pages/DoctorAppointments";
-
+import Profile from "./pages/Profile";
 import PatientDashboard from "./pages/PatientDashboard";
 
 function App() {
@@ -39,7 +39,7 @@ function App() {
 
             <Route path="appointments" element={<MyAppointments />} />
 
-            <Route path="profile" element={<h1>My Profile</h1>} />
+            <Route path="profile" element={<Profile />} />
 
             <Route
               path="doctors/:doctorId/availability"
@@ -56,6 +56,7 @@ function App() {
           <Route path="/doctor/profile" element={<DoctorProfile />} />
 
           <Route path="/doctor/appointments" element={<DoctorAppointments />} />
+          <Route path="/doctor/my-profile" element={<Profile />} />
         </Route>
         {/* Admin Routes */}
         <Route element={<ProtectedRoute allowedRoles={["admin"]} />}>
@@ -64,11 +65,15 @@ function App() {
           <Route path="/admin/doctors" element={<DoctorManagement />} />
 
           <Route path="/admin/doctors/add" element={<AddDoctor />} />
+
           <Route path="/admin/patients" element={<PatientManagement />} />
+
           <Route
             path="/admin/appointments"
             element={<AppointmentManagement />}
           />
+
+          <Route path="/admin/profile" element={<Profile />} />
         </Route>
       </Routes>
     </BrowserRouter>
