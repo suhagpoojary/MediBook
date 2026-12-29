@@ -70,7 +70,7 @@ function MyAppointments() {
         <div className="appointment-list">
           {appointments.map((appointment) => (
             <div className="appointment-card" key={appointment.id}>
-              <h3>Dr. {appointment.doctor_name}</h3>
+              <h3>Dr. {appointment.doctor_name?.replace(/^Dr\.?\s*/i, "")}</h3>
 
               <p>
                 <strong>Specialization:</strong> {appointment.specialization}

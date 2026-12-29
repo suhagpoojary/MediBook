@@ -26,21 +26,18 @@ function DoctorAvailability() {
         setIsLoading(true);
         setError("");
 
-        const [doctorResponse, availabilityResponse] =
-          await Promise.all([
-            api.get(`/doctors/${doctorId}`),
-            api.get(`/appointments/availability/${doctorId}`),
-          ]);
+        const [doctorResponse, availabilityResponse] = await Promise.all([
+          api.get(`/doctors/${doctorId}`),
+          api.get(`/appointments/availability/${doctorId}`),
+        ]);
 
         setDoctor(doctorResponse.data);
         setSlots(availabilityResponse.data);
-
       } catch (error) {
         console.error("Error fetching doctor information:", error);
 
         setError(
-          error.response?.data?.detail ||
-          "Unable to load doctor information."
+          error.response?.data?.detail || "Unable to load doctor information.",
         );
       } finally {
         setIsLoading(false);
@@ -75,22 +72,15 @@ function DoctorAvailability() {
 
       // Remove the booked slot from the list
       setSlots((previousSlots) =>
-        previousSlots.filter(
-          (slot) => slot.id !== selectedSlot.id
-        )
+        previousSlots.filter((slot) => slot.id !== selectedSlot.id),
       );
 
       setSelectedSlot(null);
       setReason("");
-
     } catch (error) {
       console.error("Booking error:", error);
 
-      setError(
-        error.response?.data?.detail ||
-        "Unable to book appointment."
-      );
-
+      setError(error.response?.data?.detail || "Unable to book appointment.");
     } finally {
       setIsBooking(false);
     }
@@ -102,7 +92,6 @@ function DoctorAvailability() {
 
   return (
     <div className="doctor-availability-container">
-
       <h1>Doctor Availability</h1>
 
       {error && <p className="error-message">{error}</p>}
@@ -111,27 +100,22 @@ function DoctorAvailability() {
       {/* Doctor Profile */}
       {doctor && (
         <div className="doctor-profile-card">
-
-          <h2>Dr. {doctor.full_name}</h2>
+          <h2>Dr. {doctor.full_name?.replace(/^Dr\.?\s*/i, "")}</h2>
 
           <p>
-            <strong>Specialization:</strong>{" "}
-            {doctor.specialization}
+            <strong>Specialization:</strong> {doctor.specialization}
           </p>
 
           <p>
-            <strong>Qualification:</strong>{" "}
-            {doctor.qualification}
+            <strong>Qualification:</strong> {doctor.qualification}
           </p>
 
           <p>
-            <strong>Experience:</strong>{" "}
-            {doctor.experience} years
+            <strong>Experience:</strong> {doctor.experience} years
           </p>
 
           <p>
-            <strong>Consultation Fee:</strong> ₹
-            {doctor.consultation_fee}
+            <strong>Consultation Fee:</strong> ₹{doctor.consultation_fee}
           </p>
 
           {doctor.bio && (
@@ -144,7 +128,6 @@ function DoctorAvailability() {
             <strong>Availability:</strong>{" "}
             {doctor.is_available ? "Available" : "Unavailable"}
           </p>
-
         </div>
       )}
 
@@ -156,7 +139,6 @@ function DoctorAvailability() {
       ) : (
         slots.map((slot) => (
           <div key={slot.id} className="availability-slot">
-
             <h3>{slot.available_date}</h3>
 
             <p>
@@ -170,11 +152,8 @@ function DoctorAvailability() {
                 setSuccess("");
               }}
             >
-              {selectedSlot?.id === slot.id
-                ? "Selected"
-                : "Select Slot"}
+              {selectedSlot?.id === slot.id ? "Selected" : "Select Slot"}
             </button>
-
           </div>
         ))
       )}
@@ -182,7 +161,6 @@ function DoctorAvailability() {
       {/* Appointment Confirmation */}
       {selectedSlot && (
         <div className="appointment-confirmation">
-
           <h2>Confirm Your Appointment</h2>
 
           <p>Date: {selectedSlot.available_date}</p>
@@ -190,7 +168,6 @@ function DoctorAvailability() {
           <p>Time: {selectedSlot.start_time}</p>
 
           <div className="reason-field">
-
             <label htmlFor="reason" className="reason-label">
               Reason for Consultation
               <span>Optional</span>
@@ -200,40 +177,26 @@ function DoctorAvailability() {
               id="reason"
               className="reason-textarea"
               value={reason}
-              onChange={(event) =>
-                setReason(event.target.value)
-              }
+              onChange={(event) => setReason(event.target.value)}
               placeholder="Briefly describe why you want to consult this doctor..."
               rows="4"
               maxLength="500"
             />
 
-            <p className="reason-hint">
-              Maximum 500 characters.
-            </p>
-
+            <p className="reason-hint">Maximum 500 characters.</p>
           </div>
 
-          <button
-            onClick={handleBooking}
-            disabled={isBooking}
-          >
-            {isBooking
-              ? "Booking..."
-              : "Confirm Appointment"}
+          <button onClick={handleBooking} disabled={isBooking}>
+            {isBooking ? "Booking..." : "Confirm Appointment"}
           </button>
-
         </div>
       )}
 
       {success && (
-        <button
-          onClick={() => navigate("/patient/appointments")}
-        >
+        <button onClick={() => navigate("/patient/appointments")}>
           View My Appointments
         </button>
       )}
-
     </div>
   );
 }

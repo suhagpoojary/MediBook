@@ -45,7 +45,7 @@ function DoctorDashboard() {
     <div className="doctor-dashboard">
       <div className="dashboard-header">
         <h1>Doctor Dashboard</h1>
-        <p>Welcome, Dr. {user?.full_name}</p>
+        <p>Welcome, Dr. {user?.full_name?.replace(/^Dr\.?\s*/i, "")}</p>
       </div>
       <div className="doctor-navigation">
         <button onClick={() => navigate("/doctor")}>Dashboard</button>
